@@ -8,5 +8,10 @@ PAI Metis fleet plane). Today it hosts exactly one thing:
   controller. It installs Tailscale, joins with a single-use auth key, and
   (when `TOKEN`/`PAI_URL` are provided) chains into controller enrollment.
 
-The script contains no secrets — keys are passed to it, single-use, minted
+- `scripts/deenroll-node-local.sh` — the graceful TEARDOWN: run with sudo
+  on a node to return it to "never met the fleet" (agent, gate, grants,
+  trust anchor, pinned key all removed; the OS untouched). Hosted here so
+  tearing a node down never depends on a live controller.
+
+The scripts contain no secrets — keys are passed to it, single-use, minted
 per node. The full runtime will land here as the OSS migration proceeds.
