@@ -1,4 +1,6 @@
 #!/bin/bash
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 PersonifAI LLC
 # Metis - Remote Node Bootstrap Script
 #
 # Joins this machine to a Metis cluster's Tailscale overlay network so the
