@@ -10,3 +10,7 @@ PAI Metis fleet plane). Today it hosts exactly one thing:
 
 The script contains no secrets — keys are passed to it, single-use, minted
 per node. The full runtime will land here as the OSS migration proceeds.
+
+## Licence
+
+Apache-2.0 — see `LICENSE`. This is the installer a stranger runs first; it is licensed to be maximally runnable, like the `noomesh-python` and `noomesh-rust` clients.
